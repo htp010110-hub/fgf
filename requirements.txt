@@ -1,0 +1,37 @@
+# Core Dependencies
+requests>=2.31.0
+aiohttp>=3.9.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Interactive Shell
+prompt-toolkit>=3.0.0
+
+# Terminal UI & Progress Bars
+rich>=13.7.0
+
+# HTML Parsing
+html5lib>=1.1
+
+# Type Hints (optional, for development)
+typing-extensions>=4.8.0
+
+# SSL/TLS (optional, for better SSL handling)
+certifi>=2023.0.0
+urllib3>=2.0.0
+
+# Development & Testing (optional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Async Support (optional, for better async performance)
+aiofiles>=23.2.0
+asyncio>=3.4.3
+
+# Proxy Support (optional, for SOCKS5 proxy)
+pysocks>=1.7.0
+
+# Security (optional, for SSL/TLS hardening)
+cryptography>=41.0.0
